@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Product — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main id="main" class="page-main">
+      <div class="container" style="padding-top:var(--space-7);padding-bottom:var(--space-9)">
+        <div class="breadcrumb" id="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Loading…</span></div>
+
+        <div id="product-root">
+          <div class="product-detail">
+            <div>
+              <div class="skeleton skeleton-card" style="aspect-ratio:1/1"></div>
+            </div>
+            <div>
+              <div class="skeleton" style="height:32px;width:70%;margin-bottom:16px"></div>
+              <div class="skeleton" style="height:18px;width:40%;margin-bottom:24px"></div>
+              <div class="skeleton" style="height:100px;width:100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="section" id="related-section" style="display:none">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow">You might also need</div>
+              <h2 class="section-title">Related products</h2>
+            </div>
+          </div>
+          <div class="grid-4" id="related-grid"></div>
+        </section>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module" src="js/pages/product-details.js"></script>
+</body>
+
+</html>

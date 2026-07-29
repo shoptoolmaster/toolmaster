@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main class="page-main">
+      <div class="error-page container">
+        <div class="error-code anim-fade-up">404</div>
+        <h1 style="margin:var(--space-4) 0 var(--space-3)">This page went missing from the shelf</h1>
+        <p class="text-secondary" style="margin-bottom:var(--space-6)">The page you're looking for doesn't exist or may
+          have moved.</p>
+        <div style="display:flex;gap:12px">
+          <a href="index.html" class="btn btn-primary btn-lg">Back to home</a>
+          <a href="categories.html" class="btn btn-secondary btn-lg">Browse catalog</a>
+        </div>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module">
+    import { initPageShell } from "./js/components/page-shell.js";
+    initPageShell();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!--
+  Paste the markup below into the EmailJS template Content editor.
+  Set the EmailJS template fields as follows:
+  To Email: {{to_email}}
+  Reply To: {{reply_to}}
+  Subject: {{subject}}
+-->
+<div style="margin: 0; padding: 24px; background-color: #f5f7fa; font-family: Arial, sans-serif; color: #243447;">
+  <div style="max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden;">
+    <div style="padding: 20px 24px; background-color: #17202a; color: #ffffff;">
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #f6a623;">Website contact form</div>
+      <div style="margin-top: 6px; font-size: 22px; font-weight: 700;">New message from {{name}}</div>
+    </div>
+    <div style="padding: 24px;">
+      <p style="margin: 0 0 20px; font-size: 15px; line-height: 1.5;">A new enquiry has been received. Reply directly to this email to contact {{name}}.</p>
+      <table role="presentation" style="width: 100%; border-collapse: collapse; font-size: 14px;">
+        <tr>
+          <td style="width: 120px; padding: 10px 0; color: #6b7280; border-bottom: 1px solid #e5e7eb;">Name</td>
+          <td style="padding: 10px 0; font-weight: 700; border-bottom: 1px solid #e5e7eb;">{{name}}</td>
+        </tr>
+        <tr>
+          <td style="width: 120px; padding: 10px 0; color: #6b7280; border-bottom: 1px solid #e5e7eb;">Email</td>
+          <td style="padding: 10px 0; border-bottom: 1px solid #e5e7eb;"><a href="mailto:{{email}}" style="color: #0f6cbd; text-decoration: none;">{{email}}</a></td>
+        </tr>
+        <tr>
+          <td style="width: 120px; padding: 10px 0; color: #6b7280; border-bottom: 1px solid #e5e7eb;">Phone</td>
+          <td style="padding: 10px 0; border-bottom: 1px solid #e5e7eb;">{{phone}}</td>
+        </tr>
+        <tr>
+          <td style="width: 120px; padding: 10px 0; color: #6b7280;">Received</td>
+          <td style="padding: 10px 0;">{{time}}</td>
+        </tr>
+      </table>
+      <div style="margin-top: 22px; padding: 16px; border-left: 4px solid #f6a623; background-color: #fffaf0;">
+        <div style="margin-bottom: 8px; font-size: 12px; font-weight: 700; color: #6b7280; letter-spacing: .5px; text-transform: uppercase;">Message</div>
+        <div style="font-size: 15px; line-height: 1.6; white-space: pre-line;">{{message}}</div>
+      </div>
+    </div>
+  </div>
+</div>

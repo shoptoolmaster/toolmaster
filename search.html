@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main id="main" class="page-main">
+      <div class="container" style="padding-top:var(--space-7);padding-bottom:var(--space-9)">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Search results</div>
+            <h2 class="section-title" id="search-title">Search</h2>
+          </div>
+          <div class="search-bar" style="width:320px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.3-4.3" />
+            </svg>
+            <input type="text" id="search-page-input" placeholder="Search products, SKU...">
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <span class="text-tertiary" id="result-count" style="font-size:13px"></span>
+          <select id="sort-select"
+            style="padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg-raised);color:var(--text-primary)">
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="az">Alphabetical: A-Z</option>
+            <option value="za">Alphabetical: Z-A</option>
+          </select>
+        </div>
+        <div class="grid-3" id="results-grid"></div>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module" src="js/pages/search.js"></script>
+</body>
+
+</html>

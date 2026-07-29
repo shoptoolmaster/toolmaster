@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToolMaster — Industrial Safety Equipment Catalog</title>
+  <meta name="description"
+    content="Browse certified industrial safety equipment — helmets, footwear, PPE, harnesses and more. Request a quote, we'll take it from there.">
+  <link rel="preconnect"
+    href="https://fonts.google.com/share?selection.family=Bebas+Neue|Lora:ital,wght@0,400..700;1,400..700|Oswald:wght@200..700">
+  <link href="https://fonts.google.com/share?selection.family=Lora:ital,wght@0,400..700;1,400..700|Oswald:wght@200..700"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+
+    <main id="main" class="page-main">
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-grid-bg blueprint-grid"></div>
+        <div class="container hero-inner">
+          <div class="anim-fade-up">
+            <div class="hero-eyebrow">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" />
+              </svg>
+              INDUSTRIAL PROCUREMENT & MRO SOLUTIONS
+            </div>
+            <h1 class="hero-title">Powering Industries. <span class="accent">Delivering Excellence.</span></h1>
+            <p class="hero-sub">Our Goal - To build long-term relationships based on Trust, Transparency and Total
+              Customer Satisfaction.</p>
+            <div class="hero-search">
+              <div class="search-bar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M21 21l-4.3-4.3" />
+                </svg>
+                <input type="text" id="hero-search-input" placeholder="Search by product, brand or SKU...">
+              </div>
+            </div>
+            <div class="hero-actions" style="margin-top:20px">
+              <a href="categories.html" class="btn btn-primary btn-lg">Browse categories</a>
+              <a href="contact.html" class="btn btn-secondary btn-lg">Request a bulk quote</a>
+            </div>
+          </div>
+
+          <div class="hero-panel card glass-card anim-scale-in stagger-2 float">
+            <span class="badge badge-amber hero-panel-tag">Live catalog</span>
+            <div class="hero-stat-grid" id="hero-stats">
+              <div class="hero-stat skeleton" style="height:80px"></div>
+              <div class="hero-stat skeleton" style="height:80px"></div>
+              <div class="hero-stat skeleton" style="height:80px"></div>
+              <div class="hero-stat skeleton" style="height:80px"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROMOTIONAL BANNER (managed from Admin -> Homepage) -->
+      <section class="container" id="promo-banner-section" style="display:none;padding-bottom:var(--space-7)">
+        <a href="categories.html" class="reveal" style="display:block">
+          <img id="promo-banner-img" src="" alt="Promotional banner"
+            style="width:100%;height:auto;display:block">
+        </a>
+      </section>
+
+      <div class="hazard-stripe"></div>
+
+      <!-- COMPANY INTRO -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Who we are</div>
+            <h2 class="section-title">COMPLETE INDUSTRIAL SUPPORT.</h2>
+          </div>
+        </div>
+        <p class="text-secondary" style="max-width:720px;font-size:15px">
+          TOOL MASTER is a trusted Industrial Procurement & MRO Solutions company dedicated to delivering high-quality
+          industrial products, reliable service and cost-effective procurement solutions.
+        </p>
+      </section>
+
+      <!-- FEATURED CATEGORIES -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Catalog</div>
+            <h2 class="section-title">Shop by category</h2>
+          </div>
+          <a href="categories.html" class="btn btn-secondary">View all categories</a>
+        </div>
+        <div class="grid-4" id="categories-grid"></div>
+      </section>
+
+      <!-- FEATURED PRODUCTS -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Handpicked</div>
+            <h2 class="section-title">Featured products</h2>
+          </div>
+        </div>
+        <div class="grid-4" id="featured-grid"></div>
+      </section>
+
+      <!-- LATEST PRODUCTS -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Just added</div>
+            <h2 class="section-title">Latest products</h2>
+          </div>
+          <a href="search.html" class="btn btn-secondary">Browse all</a>
+        </div>
+        <div class="grid-4" id="latest-grid"></div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Why ToolMaster</div>
+            <h2 class="section-title">What sets the catalog apart</h2>
+          </div>
+        </div>
+        <div class="grid-4">
+          <div class="card feature-row reveal">
+            <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" />
+              </svg></div>
+            <div>
+              <h4>Standards-checked</h4>
+              <p>Every listing states the certification it meets, not just a photo and a price.</p>
+            </div>
+          </div>
+          <div class="card feature-row reveal stagger-1">
+            <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg></div>
+            <div>
+              <h4>Full spec sheets</h4>
+              <p>Materials, sizing, applications — laid out per product, not buried in a PDF.</p>
+            </div>
+          </div>
+          <div class="card feature-row reveal stagger-2">
+            <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M20 6L9 17l-5-5" />
+              </svg></div>
+            <div>
+              <h4>Quote, not checkout</h4>
+              <p>Bulk industrial orders need a human. We confirm price and lead time with you directly.</p>
+            </div>
+          </div>
+          <div class="card feature-row reveal stagger-3">
+            <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M12 8v4l3 3" />
+                <circle cx="12" cy="12" r="10" />
+              </svg></div>
+            <div>
+              <h4>Fast turnaround</h4>
+              <p>Requests are picked up and confirmed quickly — no chasing a sales inbox.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section class="stats-strip" id="stats-strip">
+        <div><b>—</b><span>Product SKUs</span></div>
+        <div><b>—</b><span>Categories covered</span></div>
+        <div><b>—</b><span>Brands stocked</span></div>
+        <div><b>—</b><span>Orders fulfilled</span></div>
+      </section>
+
+      <!-- BRANDS -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Trusted brands</div>
+            <h2 class="section-title">Who we stock</h2>
+          </div>
+        </div>
+        <div class="brand-strip" id="brands-strip"></div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Feedback</div>
+            <h2 class="section-title">What buyers say</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="testimonials-grid"></div>
+      </section>
+
+      <!-- CTA -->
+      <section class="container" style="padding-bottom:var(--space-9)">
+        <div class="cta-banner reveal">
+          <h2>Outfitting a site? Send us the list.</h2>
+          <p>Get a consolidated quote for your full safety equipment requirement in one request.</p>
+          <a href="contact.html" class="btn btn-primary btn-lg">Request a quote</a>
+        </div>
+      </section>
+
+    </main>
+
+    <div id="footer-mount"></div>
+  </div>
+
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+
+</html>

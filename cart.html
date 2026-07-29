@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main id="main" class="page-main">
+      <div class="container" style="padding-top:var(--space-7);padding-bottom:var(--space-9)">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Cart</span></div>
+        <h2 class="section-title" style="margin-bottom:var(--space-6)">Your cart</h2>
+
+        <div id="cart-empty" class="empty-state" style="display:none">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6" />
+          </svg>
+          <h3>Your cart is empty</h3>
+          <p>Browse the catalog and add products to request a quote.</p>
+          <a href="categories.html" class="btn btn-primary" style="margin-top:16px">Browse categories</a>
+        </div>
+
+        <div class="cart-layout" id="cart-layout" style="display:none">
+          <div class="card" style="padding:var(--space-5)">
+            <div id="cart-items"></div>
+          </div>
+          <div class="card cart-summary">
+            <div class="summary-row"><span>Subtotal</span><span id="summary-subtotal">—</span></div>
+            <div class="summary-row"><span>Items</span><span id="summary-count">—</span></div>
+            <div class="summary-row total"><span>Estimated total</span><span id="summary-total">—</span></div>
+            <p class="text-tertiary" style="font-size:12px;margin:10px 0 16px">Final pricing is confirmed with you after
+              submitting the request — this is not a payment.</p>
+            <a href="checkout.html" class="btn btn-primary btn-block btn-lg">Proceed to request quote</a>
+            <button class="btn btn-ghost btn-block" id="clear-cart-btn" style="margin-top:8px">Clear cart</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module" src="js/pages/cart.js"></script>
+</body>
+
+</html>

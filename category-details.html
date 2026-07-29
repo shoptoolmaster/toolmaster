@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Category — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main id="main" class="page-main">
+      <div class="container" style="padding-top:var(--space-7)">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a
+            href="categories.html">Categories</a><span>/</span><span id="crumb-category">…</span></div>
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Category</div>
+            <h2 class="section-title" id="category-title">Loading…</h2>
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="card filters-panel" id="filters-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-3)">
+              <strong style="font-size:14px">Filters</strong>
+              <button class="btn-ghost btn btn-sm" id="close-filters" style="display:none">Close</button>
+            </div>
+            <div class="filter-group">
+              <h4>Brand</h4>
+              <div id="brand-filters"></div>
+            </div>
+            <div class="filter-group">
+              <h4>Availability</h4>
+              <label class="filter-option"><span><input type="checkbox" id="filter-instock"> In stock
+                  only</span></label>
+              <label class="filter-option"><span><input type="checkbox" id="filter-featured"> Featured
+                  only</span></label>
+            </div>
+            <div class="filter-group">
+              <h4>Price range</h4>
+              <!-- <div class="form-row" style="grid-template-columns:1fr 1fr;gap:8px"> -->
+              <div class="form-row two-col">
+                <input type="number" id="filter-min-price" placeholder="Min" class="field"
+                  style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg-raised)">
+                <input type="number" id="filter-max-price" placeholder="Max" class="field"
+                  style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg-raised)">
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-block" id="clear-filters">Clear filters</button>
+          </aside>
+
+          <div>
+            <div class="catalog-toolbar">
+              <button class="btn btn-secondary mobile-filter-toggle" id="open-filters">Filters</button>
+              <span class="text-tertiary" id="result-count" style="font-size:13px"></span>
+              <select id="sort-select"
+                style="padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg-raised);color:var(--text-primary)">
+                <option value="newest">Newest</option>
+                <option value="oldest">Oldest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="az">Alphabetical: A-Z</option>
+                <option value="za">Alphabetical: Z-A</option>
+              </select>
+            </div>
+            <div class="grid-3" id="products-grid"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module" src="js/pages/category-details.js"></script>
+</body>
+
+</html>

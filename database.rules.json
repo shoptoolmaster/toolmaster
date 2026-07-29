@@ -1,0 +1,31 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": "auth != null",
+
+    "productImages": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "categoryImages": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "brandLogos": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "testimonialPhotos": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "siteImages": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "aboutGallery": {
+      ".read": true,
+      ".write": "auth != null"
+    }
+  }
+}

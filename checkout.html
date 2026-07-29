@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — ToolMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <!-- EmailJS SDK: required for order confirmation / notification emails -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="page-shell">
+    <div id="navbar-mount"></div>
+    <main id="main" class="page-main">
+      <div class="container" style="padding-top:var(--space-7);padding-bottom:var(--space-9)">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a
+            href="cart.html">Cart</a><span>/</span><span>Checkout</span></div>
+        <h2 class="section-title" style="margin-bottom:var(--space-3)">Request a quote</h2>
+        <p class="text-secondary" style="margin-bottom:var(--space-6)">Submit your requirement below — our team will
+          confirm final pricing, stock and delivery with you directly.</p>
+
+        <div id="checkout-empty" class="empty-state" style="display:none">
+          <h3>Your cart is empty</h3>
+          <p>Add products before requesting a quote.</p>
+          <a href="categories.html" class="btn btn-primary" style="margin-top:16px">Browse categories</a>
+        </div>
+
+        <form id="checkout-form" class="checkout-layout" novalidate>
+          <div class="card" style="padding:var(--space-5)">
+            <h3 style="font-size:15px;margin-bottom:var(--space-4)">Customer details</h3>
+            <div class="form-row">
+              <div class="field"><label>Full name *</label><input type="text" id="f-name" required></div>
+              <div class="field"><label>Company name</label><input type="text" id="f-company"></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label>Phone *</label><input type="tel" id="f-phone" required></div>
+              <div class="field"><label>Email *</label><input type="email" id="f-email" required></div>
+            </div>
+
+            <h3 style="font-size:15px;margin:var(--space-6) 0 var(--space-4)">Shipping address</h3>
+            <div class="field"><label>Address <span class="text-tertiary">(optional)</span></label><textarea
+                id="f-address"></textarea></div>
+            <div class="form-row">
+              <div class="field"><label>City </label><input type="text" id="f-city"></div>
+              <div class="field"><label>State </label><input type="text" id="f-state"></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label>Country </label><input type="text" id="f-country" value="India"></div>
+              <div class="field"><label>Pincode </label><input type="text" id="f-pincode"></div>
+            </div>
+            <div class="field"><label>Order notes</label><textarea id="f-notes"
+                placeholder="Delivery timeline, site details, anything else we should know"></textarea></div>
+          </div>
+
+          <div class="card cart-summary">
+            <h3 style="font-size:15px;margin-bottom:var(--space-4)">Order summary</h3>
+            <div id="checkout-items" style="max-height:280px;overflow-y:auto;margin-bottom:var(--space-4)"></div>
+            <div class="summary-row"><span>Subtotal</span><span id="checkout-subtotal">—</span></div>
+            <div class="summary-row total"><span>Estimated total</span><span id="checkout-total">—</span></div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-btn"
+              style="margin-top:var(--space-5)">Submit quote request</button>
+            <p class="text-tertiary" style="font-size:12px;margin-top:10px">By submitting, you agree to be contacted
+              regarding this request.</p>
+          </div>
+        </form>
+
+        <div id="checkout-success" class="empty-state" style="display:none">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--brand-green)" stroke-width="2">
+            <path d="M20 6L9 17l-5-5" />
+          </svg>
+          <h3>Request submitted</h3>
+          <p>Your order number is <b class="mono" id="success-order-number"></b>. We'll reach out shortly to confirm
+            details.</p>
+          <a href="index.html" class="btn btn-primary" style="margin-top:16px">Back to home</a>
+        </div>
+      </div>
+    </main>
+    <div id="footer-mount"></div>
+  </div>
+  <script type="module" src="js/pages/checkout.js"></script>
+</body>
+
+</html>

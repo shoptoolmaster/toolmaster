@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Admin panel
+   ========================================================================== */
+
+.admin-shell { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+.admin-sidebar { background: var(--bg-raised); border-right: 1px solid var(--border); position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; padding: var(--space-5) var(--space-3); }
+.admin-logo { display: flex; align-items: center; gap: 10px; padding: var(--space-3) var(--space-3) var(--space-6); font-family: var(--font-display); font-weight: 700; }
+.admin-logo .mark { width: 28px; height: 28px; border-radius: 7px; background: var(--brand-amber); display:flex; align-items:center; justify-content:center; color:#14100B; font-weight:800; font-size: 13px; }
+.admin-nav a { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--radius-md); font-size: 14px; color: var(--text-secondary); margin-bottom: 2px; transition: all var(--dur-fast); }
+.admin-nav a:hover { background: var(--glass-bg); color: var(--text-primary); }
+.admin-nav a.active { background: var(--brand-amber-tint); color: var(--brand-amber); font-weight: 600; }
+.admin-nav-section { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-tertiary); padding: var(--space-4) 12px 6px; }
+.admin-sidebar-footer { margin-top: auto; padding: var(--space-3); border-top: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
+.admin-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--bg-raised-2); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:13px; color: var(--brand-amber); }
+
+.admin-main { display: flex; flex-direction: column; min-width: 0; }
+.admin-topbar { height: 64px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 var(--space-6); position: sticky; top: 0; background: var(--bg-overlay); backdrop-filter: blur(12px); z-index: 20; }
+.admin-topbar h1 { font-size: 18px; }
+.admin-content { padding: var(--space-6); flex: 1; }
+
+.stat-card { padding: var(--space-5); display: flex; flex-direction: column; gap: 6px; }
+.stat-card .label { font-size: 12px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; }
+.stat-card .value { font-family: var(--font-display); font-size: 28px; }
+.stat-card .delta { font-size: 12px; }
+.stat-card .delta.up { color: var(--brand-green); }
+.stat-card .delta.down { color: var(--brand-red); }
+
+.admin-panel { padding: var(--space-5); margin-bottom: var(--space-5); }
+.admin-panel-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-4); }
+.admin-panel-head h3 { font-size: 15px; }
+
+.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.data-table th { text-align: left; padding: 10px 12px; color: var(--text-tertiary); font-weight: 600; border-bottom: 1px solid var(--border); white-space: nowrap; text-transform: uppercase; font-size: 11px; letter-spacing: 0.04em; }
+.data-table td { padding: 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.data-table tr:hover td { background: var(--glass-bg); }
+.data-table img.thumb { width: 36px; height: 36px; border-radius: 6px; object-fit: contain; background: var(--bg-raised-2); }
+.table-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-4); gap: var(--space-3); flex-wrap: wrap; }
+.table-toolbar .search-bar { width: 280px; }
+.row-actions { display: flex; gap: 6px; }
+.status-select { padding: 6px 10px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg-raised); font-size: 12px; font-weight: 600; }
+
+.status-pending { color: #E5A845; }
+.status-contacted { color: #5B9DE0; }
+.status-approved { color: var(--brand-amber); }
+.status-completed { color: var(--brand-green); }
+.status-cancelled { color: var(--brand-red); }
+
+.admin-tabs { display: flex; gap: 4px; margin-bottom: var(--space-5); background: var(--bg-raised-2); padding: 4px; border-radius: var(--radius-md); width: fit-content; }
+.admin-tabs button { padding: 8px 16px; border-radius: 8px; border: none; background: transparent; color: var(--text-secondary); font-size: 13px; font-weight: 600; cursor: pointer; }
+.admin-tabs button.active { background: var(--bg-raised); color: var(--text-primary); box-shadow: var(--shadow-sm); }
+
+.image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px,1fr)); gap: 10px; margin-top: var(--space-4); }
+.image-tile { position: relative; aspect-ratio: 1/1; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border); cursor: grab; }
+.image-tile img { width: 100%; height: 100%; object-fit: contain; padding: 4px; background: var(--bg-raised-2); }
+.image-tile .cover-badge { position: absolute; top: 4px; left: 4px; font-size: 9px; padding: 2px 6px; }
+.image-tile .tile-actions { position: absolute; bottom: 0; left: 0; right: 0; display: flex; background: rgba(0,0,0,0.6); opacity: 0; transition: opacity var(--dur-fast); }
+.image-tile:hover .tile-actions { opacity: 1; }
+.image-tile .tile-actions button { flex: 1; background: none; border: none; color: #fff; padding: 6px; cursor: pointer; font-size: 11px; }
+.activity-item { display: flex; gap: 12px; padding: var(--space-3) 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.activity-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand-amber); margin-top: 6px; flex-shrink: 0; }
+.activity-item .time { color: var(--text-tertiary); font-size: 12px; }
+
+.login-shell { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: var(--space-5); }
+.login-card { width: 100%; max-width: 400px; padding: var(--space-7) var(--space-6); }
+
+.chart-legend { display: flex; gap: var(--space-4); flex-wrap: wrap; margin-top: var(--space-3); font-size: 12px; }
+.chart-legend span { display: inline-flex; align-items: center; gap: 6px; color: var(--text-secondary); }
+.chart-legend i { width: 10px; height: 10px; border-radius: 3px; }
+
+@media (max-width: 980px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-sidebar { position: fixed; z-index: 400; left: 0; top: 0; transform: translateX(-100%); transition: transform var(--dur-med); width: 240px; }
+  .admin-sidebar.is-open { transform: translateX(0); }
+}

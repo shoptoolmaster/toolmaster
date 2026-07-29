@@ -1,0 +1,70 @@
+rules_version = '2';
+
+// ============================================================================
+// FIRESTORE SECURITY RULES — ToolMaster
+// ----------------------------------------------------------------------------
+// Copy this file's contents into Firebase Console -> Firestore Database ->
+// Rules, or deploy with the Firebase CLI (firebase deploy --only firestore:rules).
+//
+// Model:
+//   - Anyone (including signed-out visitors) can READ products, categories,
+//     brands, testimonials and settings, and CREATE new orders.
+//   - Only signed-in admins (any account in Firebase Authentication counts
+//     as an admin — see the "admins" collection note below if you want to
+//     restrict to specific UIDs) can write to products/categories/brands/
+//     testimonials/settings, and can read/update/delete orders.
+// ============================================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null;
+      // To restrict admin rights to specific accounts only, replace the
+      // line above with something like:
+      // return request.auth != null &&
+      //   exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /brands/{brandId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /testimonials/{testimonialId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /settings/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /orders/{orderId} {
+      allow create: if true; // visitors can submit a quote request
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /admins/{uid} {
+      allow read: if isAdmin();
+      allow write: if false; // manage this collection manually from the console
+    }
+
+    match /activity/{entryId} {
+      allow read: if isAdmin();
+      allow create: if true; // storefront checkout logs order-placed activity
+      allow update, delete: if isAdmin();
+    }
+  }
+}
